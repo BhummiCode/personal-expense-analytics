@@ -1,0 +1,47 @@
+Date,Category,Description,Amount,Payment_Method
+2024-01-03,Food,Grocery shopping,850,Cash
+2024-01-05,Transport,Auto rickshaw,120,Cash
+2024-01-07,Entertainment,Movie tickets,400,UPI
+2024-01-10,Food,Restaurant dinner,650,UPI
+2024-01-12,Utilities,Electricity bill,1200,Net Banking
+2024-01-15,Education,Online course,999,UPI
+2024-01-18,Food,Grocery shopping,920,Cash
+2024-01-20,Health,Medicine,350,Cash
+2024-01-22,Transport,Metro card recharge,500,UPI
+2024-01-25,Entertainment,OTT subscription,499,UPI
+2024-01-28,Food,Cafe,280,UPI
+2024-01-30,Clothing,T-shirt,699,UPI
+2024-02-02,Food,Grocery shopping,780,Cash
+2024-02-05,Transport,Cab ride,320,UPI
+2024-02-08,Utilities,Internet bill,799,Net Banking
+2024-02-10,Food,Restaurant lunch,450,UPI
+2024-02-13,Health,Doctor visit,500,Cash
+2024-02-15,Education,Books,650,Cash
+2024-02-18,Food,Grocery shopping,870,Cash
+2024-02-20,Entertainment,Gaming,599,UPI
+2024-02-22,Transport,Auto rickshaw,90,Cash
+2024-02-25,Food,Bakery,180,Cash
+2024-02-27,Clothing,Jeans,1299,UPI
+2024-03-01,Food,Grocery shopping,900,Cash
+2024-03-04,Transport,Metro card recharge,500,UPI
+2024-03-06,Utilities,Electricity bill,1350,Net Banking
+2024-03-09,Food,Restaurant dinner,750,UPI
+2024-03-11,Health,Gym membership,1500,UPI
+2024-03-14,Education,Online course,799,UPI
+2024-03-17,Food,Grocery shopping,850,Cash
+2024-03-19,Entertainment,Concert tickets,800,UPI
+2024-03-22,Food,Cafe,320,UPI
+2024-03-25,Transport,Cab ride,450,UPI
+2024-03-28,Clothing,Shoes,1899,UPI
+2024-03-30,Health,Medicine,280,Cash
+2024-04-02,Food,Grocery shopping,920,Cash
+2024-04-05,Transport,Auto rickshaw,150,Cash
+2024-04-08,Utilities,Internet bill,799,Net Banking
+2024-04-10,Food,Restaurant lunch,520,UPI
+2024-04-13,Entertainment,OTT subscription,499,UPI
+2024-04-15,Education,Workshop,1200,UPI
+2024-04-18,Food,Grocery shopping,830,Cash
+2024-04-20,Health,Medicine,450,Cash
+2024-04-22,Transport,Metro card recharge,500,UPI
+2024-04-25,Food,Bakery,200,Cash
+2024-04-28,Clothing,Kurta,899,UPI
